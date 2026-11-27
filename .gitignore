@@ -1,0 +1,41 @@
+# ===== Python 虚拟环境（体积大、不可跨平台，绝不提交）=====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== Python 缓存 =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== 测试与覆盖率 =====
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ===== PyCharm / IDEA（每个人配置不同，不提交）=====
+.idea/
+*.iml
+
+# ===== 编辑器 =====
+.vscode/
+*.swp
+*.swo
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 日志与临时文件 =====
+*.log
+*.tmp
+~$*
