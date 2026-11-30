@@ -3,7 +3,7 @@
 # 索引
 # 修改
 # 删除...del s[]
-#切片    s{start:end:step}
+#切片    s[start:end:step]
 
 # # 列表list的常见方法
 # s = [1,2,3,5,7,3,6,8,9]
