@@ -54,7 +54,7 @@
 
 
 
-student = (
+students = (
     ("s001", "王林", 85, 92, 78),
     ("s002", "李慕婉", 92, 88, 95),
     ("s003", "十三", 78, 85, 82),
@@ -67,31 +67,44 @@ student = (
     ("s010", "遁天", 66, 59, 72),
 )
 print("学号\t\t姓名\t\t语文\t\t数学\t\t英语\t\t总分\t\t平均分")
-for s in student:
-    total = s[2] + s[3] + s[4]
+
+# 方式一
+# for s in students:
+#     total = s[2] + s[3] + s[4]
+#     average = total / 3
+#     print(f"{s[0]} \t {s[1]} \t {s[2]} \t {s[3]} \t {s[4]} \t {total} \t {average:.1f}")
+
+# 方式二：元组的解包
+for student_id, name, chinese, math, english in students:
+    total = chinese + math + english
     average = total / 3
-    print(f"{s[0]} \t {s[1]} \t {s[2]} \t {s[3]} \t {s[4]} \t {total} \t {average:.1f}")
-
-chinese = [s[2] for s in student]
-math    = [s[3] for s in student]
-english = [s[4] for s in student]
-print(chinese)
-print(math)
-print(english)
-print(f"语文最高分：{max(chinese)}，最低分：{min(chinese)}，平均分：{sum(chinese)/len(chinese):.1f}")
-print(f"数学最高分：{max(math)}，最低分：{min(math)}，平均分：{sum(math)/len(math):.1f}")
-print(f"英语最高分：{max(english)}，最低分：{min(english)}，平均分：{sum(english)/len(english):.1f}")
+    print(f"{student_id} \t {name} \t {chinese} \t {math} \t {english} \t {total} \t {average:.1f}")
 
 
-for s in student:
-    total = s[2] + s[3] + s[4]
+chinese_scores = [s[2] for s in students]
+math_scores    = [s[3] for s in students]
+english_scores = [s[4] for s in students]
+print(chinese_scores)
+print(math_scores)
+print(english_scores)
+print(f"语文最高分：{max(chinese_scores)}，最低分：{min(chinese_scores)}，平均分：{sum(chinese_scores)/len(chinese_scores):.1f}")
+print(f"数学最高分：{max(math_scores)}，最低分：{min(math_scores)}，平均分：{sum(math_scores)/len(math_scores):.1f}")
+print(f"英语最高分：{max(english_scores)}，最低分：{min(english_scores)}，平均分：{sum(english_scores)/len(english_scores):.1f}")
+
+# 方式一
+# for s in students:
+#     total = s[2] + s[3] + s[4]
+#     average = total / 3
+#     if average > 90:
+#         print(f"{s[1]}同学，平均分 {average:.1f}，成绩优秀")
+
+# 方式二
+
+for student_id, name, chinese, math, english in students:
+    total = chinese + math + english
     average = total / 3
     if average > 90:
-        print(f"{s[1]}同学，平均分 {average:.1f}，成绩优秀")
-
-
-
-
+        print(f"{name}同学，平均分 {average:.1f}，成绩优秀")
 
 
 
