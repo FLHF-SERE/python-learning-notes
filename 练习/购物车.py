@@ -13,7 +13,7 @@ shopping_cart = {}
 
 # 1. 制作菜单
 print("欢迎使用购物车管理系统")
-meun = """
+menu = """
 #########购物车系统##########
 #       1. 添加购物车       #
 #       2. 修改购物车       #
@@ -26,7 +26,7 @@ print("欢迎使用购物车管理系统")
 
 while True:
 
-    print(meun)
+    print(menu)
     choice = input("请输入你的选择(1-5): ")
     match choice:
         case "1": # 添加购物车
@@ -62,10 +62,11 @@ while True:
                 print("购物车为空，请先添加商品")
             else:
                 for goods_name, goods_info in shopping_cart.items():
-                    print(f"商品名称：{goods_name}，商品价格：{goods_info['价格']}，商品数量：{goods_info['数量']}")
+                    print(f"商品名称：{goods_name}，商品价格：{goods_info['价格']}，商品数量：{goods_info['数量']},已查询")
 
         case "5": # 退出购物车
             print("欢迎下次使用")
             break
         case _: # 默认
             print("输入错误，请重新输入")
+
