@@ -22,7 +22,7 @@ menu = """
 #       5. 退出购物车       #
 ###########################
 """
-print("欢迎使用购物车管理系统")
+
 
 while True:
 
@@ -62,7 +62,7 @@ while True:
                 print("购物车为空，请先添加商品")
             else:
                 for goods_name, goods_info in shopping_cart.items():
-                    print(f"商品名称：{goods_name}，商品价格：{goods_info['价格']}，商品数量：{goods_info['数量']},已查询")
+                    print(f"商品名称：{goods_name}，商品价格：{goods_info['价格']}，商品数量：{goods_info['数量']}，已查询")
 
         case "5": # 退出购物车
             print("欢迎下次使用")
