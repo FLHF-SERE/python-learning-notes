@@ -32,7 +32,10 @@ match operator:
     case "*":
         print(num1 * num2)
     case "/":
-        print(num1 / num2)
+        if num2 == 0:
+            print("false")
+        else:
+            print(num1 / num2)
     case _:
         print("false")
 
