@@ -1,4 +1,4 @@
-# 第三章 前置知识：看懂 python-autotest 项目需要补的四个语法
+# 接口自动化 前置知识：看懂 python-autotest 项目需要补的四个语法
 # 说明：这个文件不是新知识点，是把 python-autotest 项目里用到、但第二章还没学的语法单独拎出来
 #      每个概念配最小示例，直接运行看输出即可
 # 运行：在 PyCharm 里右键 Run，或命令行 python "01.def函数.py"
